@@ -1,8 +1,20 @@
 {
   "name": "@flixer/dj",
   "version": "0.1.0",
-  "private": true,
+  "description": "In-browser DJ studio library for Flixer manual radio and music mixing",
+  "license": "MIT",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/flixermedia/flixer-dj.git"
+  },
+  "homepage": "https://github.com/flixermedia/flixer-dj#readme",
+  "bugs": {
+    "url": "https://github.com/flixermedia/flixer-dj/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "main": "./dist/index.js",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -19,7 +31,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc -b && vite build",
-    "test": "vitest run"
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
   },
   "peerDependencies": {
     "vue": "^3.5.0"
