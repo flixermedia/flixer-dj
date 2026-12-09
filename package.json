@@ -1,5 +1,5 @@
 {
-  "name": "@flixer/dj",
+  "name": "@flixermedia/dj",
   "version": "0.1.0",
   "description": "In-browser DJ studio library for Flixer manual radio and music mixing",
   "license": "MIT",
@@ -13,7 +13,7 @@
     "url": "https://github.com/flixermedia/flixer-dj/issues"
   },
   "publishConfig": {
-    "access": "public"
+    "registry": "https://npm.pkg.github.com"
   },
   "main": "./dist/index.js",
   "module": "./dist/index.js",

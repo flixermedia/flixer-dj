@@ -16,7 +16,7 @@
 > **Under active development.** Flixer components and integration contracts may change. Review release notes before upgrading production installations.
 
 > [!NOTE]
-> **Role in Flixer:** Standalone Vue 3, TypeScript, Web Audio API, and Web MIDI DJ library (`@flixer/dj`) used by [Flixer Web](https://github.com/flixermedia/flixer-web) to power live manual radio station broadcasts and user DJ studio sessions.
+> **Role in Flixer:** Standalone Vue 3, TypeScript, Web Audio API, and Web MIDI DJ library (`@flixermedia/dj`) used by [Flixer Web](https://github.com/flixermedia/flixer-web) to power live manual radio station broadcasts and user DJ studio sessions.
 
 ## Screenshots
 
@@ -61,8 +61,8 @@ Open `http://localhost:5173` to launch the standalone studio with built-in demo 
 
 ```vue
 <script setup lang="ts">
-import { FlixerDjApp } from '@flixer/dj'
-import '@flixer/dj/style.css'
+import { FlixerDjApp } from '@flixermedia/dj'
+import '@flixermedia/dj/style.css'
 </script>
 
 <template>
