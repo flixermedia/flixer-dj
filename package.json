@@ -1,6 +1,6 @@
 {
   "name": "@flixermedia/dj",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "In-browser DJ studio library for Flixer manual radio and music mixing",
   "license": "MIT",
   "type": "module",
